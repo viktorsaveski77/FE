@@ -1,0 +1,209 @@
+body {
+  background: linear-gradient(135deg, #e0e7ff 0%, #f9fafb 100%);
+  min-height: 100vh;
+  font-family: "Segoe UI", "Roboto", "Arial", sans-serif;
+}
+
+.aiagent-container {
+  max-width: 420px;
+  margin: 60px auto;
+  padding: 32px 24px;
+  background: rgba(255, 255, 255, 0.97);
+  border-radius: 16px;
+  box-shadow: 0 4px 24px rgba(79, 140, 255, 0.1),
+    0 1.5px 8px rgba(0, 0, 0, 0.04);
+  border: 1.5px solid #e0e7ff;
+  text-align: center;
+}
+
+.aiagent-btn {
+  background: linear-gradient(90deg, #4f8cff 60%, #6a9cff 100%);
+  color: #fff;
+  border: none;
+  border-radius: 8px;
+  padding: 14px 0;
+  font-size: 1.1rem;
+  font-weight: 500;
+  cursor: pointer;
+  width: 80%;
+  margin: 18px 0 0 0;
+  box-shadow: 0 2px 8px rgba(79, 140, 255, 0.08);
+  transition: background 0.2s;
+}
+.aiagent-btn:disabled {
+  background: #b3c7f7;
+  cursor: not-allowed;
+}
+
+.aiagent-loader {
+  margin-top: 18px;
+  font-size: 1.08rem;
+  color: #4f8cff;
+}
+
+.aiagent-error {
+  color: #d32f2f;
+  margin-top: 14px;
+}
+
+.aiagent-response {
+  margin-top: 28px;
+  background: #f4f8ff;
+  border-radius: 10px;
+  box-shadow: 0 1px 6px rgba(0, 0, 0, 0.06);
+  padding: 18px 14px;
+  border: 1.5px solid #e0e7ff;
+  color: #222;
+  font-size: 1.08rem;
+}
+
+.aiagent-input {
+  width: 80%;
+  padding: 10px;
+  border-radius: 8px;
+  border: 1.5px solid #b3c7f7;
+  font-size: 1rem;
+  background: #f4f8ff;
+  margin-bottom: 12px;
+  margin-top: 10px;
+  transition: border 0.2s;
+}
+.aiagent-input:focus {
+  border: 1.5px solid #4f8cff;
+  outline: none;
+}
+/* AI Agent specific styles */
+.aiagent-container {
+  max-width: 540px;
+  margin: 48px auto;
+  padding: 32px 28px;
+  background: rgba(255, 255, 255, 0.95);
+  border-radius: 18px;
+  box-shadow: 0 4px 32px rgba(79, 140, 255, 0.1),
+    0 1.5px 8px rgba(0, 0, 0, 0.04);
+  border: 1.5px solid #e0e7ff;
+}
+
+.aiagent-input {
+  width: 100%;
+  padding: 12px;
+  border-radius: 8px;
+  border: 1.5px solid #b3c7f7;
+  font-size: 1rem;
+  background: #f4f8ff;
+  margin-bottom: 16px;
+  transition: border 0.2s;
+  box-sizing: border-box;
+}
+
+.aiagent-input:focus {
+  border: 1.5px solid #4f8cff;
+  outline: none;
+}
+
+.aiagent-btn {
+  width: 100%;
+  background: linear-gradient(90deg, #4f8cff 60%, #6a9cff 100%);
+  color: #fff;
+  border: none;
+  border-radius: 8px;
+  padding: 12px 0;
+  font-size: 1.08rem;
+  font-weight: 500;
+  cursor: pointer;
+  box-shadow: 0 2px 8px rgba(79, 140, 255, 0.08);
+  transition: background 0.2s;
+}
+
+.aiagent-btn:disabled {
+  background: #b3c7f7;
+  cursor: not-allowed;
+}
+
+.aiagent-loader {
+  margin-top: 20px;
+  font-size: 1.1rem;
+  color: #4f8cff;
+  text-align: center;
+}
+
+.aiagent-error {
+  color: #d32f2f;
+  margin-top: 12px;
+  text-align: center;
+  padding: 12px;
+  background: #ffebee;
+  border-radius: 8px;
+  border: 1px solid #ef9a9a;
+}
+
+.aiagent-response {
+  margin-top: 24px;
+}
+
+.aiagent-response strong {
+  display: block;
+  color: #4f8cff;
+  font-size: 1.1rem;
+  margin-bottom: 16px;
+}
+
+.aiagent-data-container {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.aiagent-data-card {
+  background: #f4f8ff;
+  border-radius: 12px;
+  overflow: hidden;
+  border: 1.5px solid #e0e7ff;
+  box-shadow: 0 2px 8px rgba(79, 140, 255, 0.06);
+}
+
+.aiagent-data-header {
+  background: linear-gradient(90deg, #4f8cff 60%, #6a9cff 100%);
+  color: white;
+  padding: 12px 18px;
+  font-weight: 600;
+  font-size: 1.05rem;
+}
+
+.aiagent-data-content {
+  padding: 16px 18px;
+}
+
+.aiagent-data-row {
+  display: grid;
+  grid-template-columns: 140px 1fr;
+  gap: 12px;
+  padding: 10px 0;
+  border-bottom: 1px solid #e0e7ff;
+}
+
+.aiagent-data-row:last-child {
+  border-bottom: none;
+}
+
+.aiagent-data-key {
+  font-weight: 600;
+  color: #4f8cff;
+  text-transform: capitalize;
+}
+
+.aiagent-data-value {
+  color: #333;
+  word-break: break-word;
+}
+
+.aiagent-plain-text {
+  background: #f4f8ff;
+  padding: 16px;
+  border-radius: 8px;
+  border: 1.5px solid #e0e7ff;
+  color: #333;
+  line-height: 1.6;
+  white-space: pre-wrap;
+  word-break: break-word;
+}
